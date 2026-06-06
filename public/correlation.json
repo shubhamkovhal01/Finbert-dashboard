@@ -1,0 +1,816 @@
+{
+  "overall": {
+    "pearson_r": -0.0656,
+    "p_value": 0.4713,
+    "significant": false,
+    "n": 123
+  },
+  "by_sector": [
+    {
+      "sector": "Automotive",
+      "r": 0.2798,
+      "p": 0.3124,
+      "n": 15
+    },
+    {
+      "sector": "Energy",
+      "r": -0.3126,
+      "p": 0.2065,
+      "n": 18
+    },
+    {
+      "sector": "Financials",
+      "r": -0.0812,
+      "p": 0.7061,
+      "n": 24
+    },
+    {
+      "sector": "Healthcare",
+      "r": 0.3693,
+      "p": 0.0758,
+      "n": 24
+    },
+    {
+      "sector": "Macro",
+      "r": -0.2186,
+      "p": 0.4948,
+      "n": 12
+    },
+    {
+      "sector": "Technology",
+      "r": -0.1361,
+      "p": 0.4733,
+      "n": 30
+    }
+  ],
+  "daily_sentiment": [
+    {
+      "date": "2026-05-30",
+      "score": -0.0398
+    },
+    {
+      "date": "2026-05-31",
+      "score": -0.1876
+    },
+    {
+      "date": "2026-06-01",
+      "score": -0.0719
+    },
+    {
+      "date": "2026-06-02",
+      "score": -0.0043
+    },
+    {
+      "date": "2026-06-03",
+      "score": -0.0156
+    },
+    {
+      "date": "2026-06-04",
+      "score": -0.0217
+    },
+    {
+      "date": "2026-06-05",
+      "score": -0.0706
+    }
+  ],
+  "scatter_data": [
+    {
+      "sentiment": -0.2403,
+      "return": 0.1205,
+      "sector": "Energy",
+      "ticker": "XOM"
+    },
+    {
+      "sentiment": -0.2403,
+      "return": 0.9256,
+      "sector": "Energy",
+      "ticker": "CVX"
+    },
+    {
+      "sentiment": -0.2403,
+      "return": 3.3059,
+      "sector": "Energy",
+      "ticker": "SLB"
+    },
+    {
+      "sentiment": -0.3766,
+      "return": 1.4768,
+      "sector": "Financials",
+      "ticker": "JPM"
+    },
+    {
+      "sentiment": -0.3766,
+      "return": 1.5259,
+      "sector": "Financials",
+      "ticker": "GS"
+    },
+    {
+      "sentiment": -0.3766,
+      "return": 1.8831,
+      "sector": "Financials",
+      "ticker": "BAC"
+    },
+    {
+      "sentiment": -0.3766,
+      "return": 1.8814,
+      "sector": "Financials",
+      "ticker": "MS"
+    },
+    {
+      "sentiment": -0.01,
+      "return": -0.2774,
+      "sector": "Healthcare",
+      "ticker": "JNJ"
+    },
+    {
+      "sentiment": -0.01,
+      "return": -0.3121,
+      "sector": "Healthcare",
+      "ticker": "PFE"
+    },
+    {
+      "sentiment": -0.01,
+      "return": -0.9119,
+      "sector": "Healthcare",
+      "ticker": "MRNA"
+    },
+    {
+      "sentiment": -0.01,
+      "return": -0.5107,
+      "sector": "Healthcare",
+      "ticker": "UNH"
+    },
+    {
+      "sentiment": 0.1398,
+      "return": 0.1358,
+      "sector": "Macro",
+      "ticker": "SPY"
+    },
+    {
+      "sentiment": 0.1398,
+      "return": 0.4605,
+      "sector": "Macro",
+      "ticker": "QQQ"
+    },
+    {
+      "sentiment": 0.2811,
+      "return": 2.9023,
+      "sector": "Technology",
+      "ticker": "AAPL"
+    },
+    {
+      "sentiment": 0.2811,
+      "return": -4.1714,
+      "sector": "Technology",
+      "ticker": "MSFT"
+    },
+    {
+      "sentiment": 0.2811,
+      "return": -0.6864,
+      "sector": "Technology",
+      "ticker": "NVDA"
+    },
+    {
+      "sentiment": 0.2811,
+      "return": -3.8579,
+      "sector": "Technology",
+      "ticker": "GOOGL"
+    },
+    {
+      "sentiment": 0.2811,
+      "return": -0.473,
+      "sector": "Technology",
+      "ticker": "META"
+    },
+    {
+      "sentiment": -0.0502,
+      "return": 1.89,
+      "sector": "Automotive",
+      "ticker": "TSLA"
+    },
+    {
+      "sentiment": -0.0502,
+      "return": -2.8863,
+      "sector": "Automotive",
+      "ticker": "F"
+    },
+    {
+      "sentiment": -0.0502,
+      "return": -1.149,
+      "sector": "Automotive",
+      "ticker": "GM"
+    },
+    {
+      "sentiment": -0.4518,
+      "return": 0.1205,
+      "sector": "Energy",
+      "ticker": "XOM"
+    },
+    {
+      "sentiment": -0.4518,
+      "return": 0.9256,
+      "sector": "Energy",
+      "ticker": "CVX"
+    },
+    {
+      "sentiment": -0.4518,
+      "return": 3.3059,
+      "sector": "Energy",
+      "ticker": "SLB"
+    },
+    {
+      "sentiment": -0.3071,
+      "return": 1.4768,
+      "sector": "Financials",
+      "ticker": "JPM"
+    },
+    {
+      "sentiment": -0.3071,
+      "return": 1.5259,
+      "sector": "Financials",
+      "ticker": "GS"
+    },
+    {
+      "sentiment": -0.3071,
+      "return": 1.8831,
+      "sector": "Financials",
+      "ticker": "BAC"
+    },
+    {
+      "sentiment": -0.3071,
+      "return": 1.8814,
+      "sector": "Financials",
+      "ticker": "MS"
+    },
+    {
+      "sentiment": -0.0432,
+      "return": -0.2774,
+      "sector": "Healthcare",
+      "ticker": "JNJ"
+    },
+    {
+      "sentiment": -0.0432,
+      "return": -0.3121,
+      "sector": "Healthcare",
+      "ticker": "PFE"
+    },
+    {
+      "sentiment": -0.0432,
+      "return": -0.9119,
+      "sector": "Healthcare",
+      "ticker": "MRNA"
+    },
+    {
+      "sentiment": -0.0432,
+      "return": -0.5107,
+      "sector": "Healthcare",
+      "ticker": "UNH"
+    },
+    {
+      "sentiment": 0.0108,
+      "return": 0.1358,
+      "sector": "Macro",
+      "ticker": "SPY"
+    },
+    {
+      "sentiment": 0.0108,
+      "return": 0.4605,
+      "sector": "Macro",
+      "ticker": "QQQ"
+    },
+    {
+      "sentiment": -0.1193,
+      "return": 2.9023,
+      "sector": "Technology",
+      "ticker": "AAPL"
+    },
+    {
+      "sentiment": -0.1193,
+      "return": -4.1714,
+      "sector": "Technology",
+      "ticker": "MSFT"
+    },
+    {
+      "sentiment": -0.1193,
+      "return": -0.6864,
+      "sector": "Technology",
+      "ticker": "NVDA"
+    },
+    {
+      "sentiment": -0.1193,
+      "return": -3.8579,
+      "sector": "Technology",
+      "ticker": "GOOGL"
+    },
+    {
+      "sentiment": -0.1193,
+      "return": -0.473,
+      "sector": "Technology",
+      "ticker": "META"
+    },
+    {
+      "sentiment": -0.0445,
+      "return": 1.89,
+      "sector": "Automotive",
+      "ticker": "TSLA"
+    },
+    {
+      "sentiment": -0.0445,
+      "return": -2.8863,
+      "sector": "Automotive",
+      "ticker": "F"
+    },
+    {
+      "sentiment": -0.0445,
+      "return": -1.149,
+      "sector": "Automotive",
+      "ticker": "GM"
+    },
+    {
+      "sentiment": -0.2505,
+      "return": 0.1205,
+      "sector": "Energy",
+      "ticker": "XOM"
+    },
+    {
+      "sentiment": -0.2505,
+      "return": 0.9256,
+      "sector": "Energy",
+      "ticker": "CVX"
+    },
+    {
+      "sentiment": -0.2505,
+      "return": 3.3059,
+      "sector": "Energy",
+      "ticker": "SLB"
+    },
+    {
+      "sentiment": -0.1691,
+      "return": 1.4768,
+      "sector": "Financials",
+      "ticker": "JPM"
+    },
+    {
+      "sentiment": -0.1691,
+      "return": 1.5259,
+      "sector": "Financials",
+      "ticker": "GS"
+    },
+    {
+      "sentiment": -0.1691,
+      "return": 1.8831,
+      "sector": "Financials",
+      "ticker": "BAC"
+    },
+    {
+      "sentiment": -0.1691,
+      "return": 1.8814,
+      "sector": "Financials",
+      "ticker": "MS"
+    },
+    {
+      "sentiment": 0.387,
+      "return": -0.2774,
+      "sector": "Healthcare",
+      "ticker": "JNJ"
+    },
+    {
+      "sentiment": 0.387,
+      "return": -0.3121,
+      "sector": "Healthcare",
+      "ticker": "PFE"
+    },
+    {
+      "sentiment": 0.387,
+      "return": -0.9119,
+      "sector": "Healthcare",
+      "ticker": "MRNA"
+    },
+    {
+      "sentiment": 0.387,
+      "return": -0.5107,
+      "sector": "Healthcare",
+      "ticker": "UNH"
+    },
+    {
+      "sentiment": -0.2803,
+      "return": 0.1358,
+      "sector": "Macro",
+      "ticker": "SPY"
+    },
+    {
+      "sentiment": -0.2803,
+      "return": 0.4605,
+      "sector": "Macro",
+      "ticker": "QQQ"
+    },
+    {
+      "sentiment": -0.1635,
+      "return": 2.9023,
+      "sector": "Technology",
+      "ticker": "AAPL"
+    },
+    {
+      "sentiment": -0.1635,
+      "return": -4.1714,
+      "sector": "Technology",
+      "ticker": "MSFT"
+    },
+    {
+      "sentiment": -0.1635,
+      "return": -0.6864,
+      "sector": "Technology",
+      "ticker": "NVDA"
+    },
+    {
+      "sentiment": -0.1635,
+      "return": -3.8579,
+      "sector": "Technology",
+      "ticker": "GOOGL"
+    },
+    {
+      "sentiment": -0.1635,
+      "return": -0.473,
+      "sector": "Technology",
+      "ticker": "META"
+    },
+    {
+      "sentiment": -0.0071,
+      "return": -0.0094,
+      "sector": "Automotive",
+      "ticker": "TSLA"
+    },
+    {
+      "sentiment": -0.0071,
+      "return": -2.7245,
+      "sector": "Automotive",
+      "ticker": "F"
+    },
+    {
+      "sentiment": -0.0071,
+      "return": -0.0367,
+      "sector": "Automotive",
+      "ticker": "GM"
+    },
+    {
+      "sentiment": -0.1918,
+      "return": 1.9858,
+      "sector": "Energy",
+      "ticker": "XOM"
+    },
+    {
+      "sentiment": -0.1918,
+      "return": 1.1517,
+      "sector": "Energy",
+      "ticker": "CVX"
+    },
+    {
+      "sentiment": -0.1918,
+      "return": 1.0397,
+      "sector": "Energy",
+      "ticker": "SLB"
+    },
+    {
+      "sentiment": -0.3838,
+      "return": -0.0365,
+      "sector": "Financials",
+      "ticker": "JPM"
+    },
+    {
+      "sentiment": -0.3838,
+      "return": -2.2131,
+      "sector": "Financials",
+      "ticker": "GS"
+    },
+    {
+      "sentiment": -0.3838,
+      "return": -0.1524,
+      "sector": "Financials",
+      "ticker": "BAC"
+    },
+    {
+      "sentiment": -0.3838,
+      "return": -2.2514,
+      "sector": "Financials",
+      "ticker": "MS"
+    },
+    {
+      "sentiment": 0.3745,
+      "return": 0.157,
+      "sector": "Healthcare",
+      "ticker": "JNJ"
+    },
+    {
+      "sentiment": 0.3745,
+      "return": -0.8219,
+      "sector": "Healthcare",
+      "ticker": "PFE"
+    },
+    {
+      "sentiment": 0.3745,
+      "return": 7.4934,
+      "sector": "Healthcare",
+      "ticker": "MRNA"
+    },
+    {
+      "sentiment": 0.3745,
+      "return": -0.2434,
+      "sector": "Healthcare",
+      "ticker": "UNH"
+    },
+    {
+      "sentiment": -0.1412,
+      "return": -0.7017,
+      "sector": "Macro",
+      "ticker": "SPY"
+    },
+    {
+      "sentiment": -0.1412,
+      "return": -0.2613,
+      "sector": "Macro",
+      "ticker": "QQQ"
+    },
+    {
+      "sentiment": 0.045,
+      "return": -1.5673,
+      "sector": "Technology",
+      "ticker": "AAPL"
+    },
+    {
+      "sentiment": 0.045,
+      "return": -3.1656,
+      "sector": "Technology",
+      "ticker": "MSFT"
+    },
+    {
+      "sentiment": 0.045,
+      "return": -3.6218,
+      "sector": "Technology",
+      "ticker": "NVDA"
+    },
+    {
+      "sentiment": 0.045,
+      "return": -0.7904,
+      "sector": "Technology",
+      "ticker": "GOOGL"
+    },
+    {
+      "sentiment": 0.045,
+      "return": 4.2418,
+      "sector": "Technology",
+      "ticker": "META"
+    },
+    {
+      "sentiment": 0.0513,
+      "return": -1.2391,
+      "sector": "Automotive",
+      "ticker": "TSLA"
+    },
+    {
+      "sentiment": 0.0513,
+      "return": -2.3552,
+      "sector": "Automotive",
+      "ticker": "F"
+    },
+    {
+      "sentiment": 0.0513,
+      "return": 1.8605,
+      "sector": "Automotive",
+      "ticker": "GM"
+    },
+    {
+      "sentiment": -0.3029,
+      "return": -0.3213,
+      "sector": "Energy",
+      "ticker": "XOM"
+    },
+    {
+      "sentiment": -0.3029,
+      "return": -0.7169,
+      "sector": "Energy",
+      "ticker": "CVX"
+    },
+    {
+      "sentiment": -0.3029,
+      "return": 2.0405,
+      "sector": "Energy",
+      "ticker": "SLB"
+    },
+    {
+      "sentiment": -0.1164,
+      "return": 3.3372,
+      "sector": "Financials",
+      "ticker": "JPM"
+    },
+    {
+      "sentiment": -0.1164,
+      "return": 4.9557,
+      "sector": "Financials",
+      "ticker": "GS"
+    },
+    {
+      "sentiment": -0.1164,
+      "return": 3.3779,
+      "sector": "Financials",
+      "ticker": "BAC"
+    },
+    {
+      "sentiment": -0.1164,
+      "return": 3.8689,
+      "sector": "Financials",
+      "ticker": "MS"
+    },
+    {
+      "sentiment": 0.4078,
+      "return": 2.2084,
+      "sector": "Healthcare",
+      "ticker": "JNJ"
+    },
+    {
+      "sentiment": 0.4078,
+      "return": 1.3812,
+      "sector": "Healthcare",
+      "ticker": "PFE"
+    },
+    {
+      "sentiment": 0.4078,
+      "return": 5.1569,
+      "sector": "Healthcare",
+      "ticker": "MRNA"
+    },
+    {
+      "sentiment": 0.4078,
+      "return": 5.1645,
+      "sector": "Healthcare",
+      "ticker": "UNH"
+    },
+    {
+      "sentiment": -0.1724,
+      "return": 0.3779,
+      "sector": "Macro",
+      "ticker": "SPY"
+    },
+    {
+      "sentiment": -0.1724,
+      "return": -0.4837,
+      "sector": "Macro",
+      "ticker": "QQQ"
+    },
+    {
+      "sentiment": -0.1126,
+      "return": 0.3126,
+      "sector": "Technology",
+      "ticker": "AAPL"
+    },
+    {
+      "sentiment": -0.1126,
+      "return": 0.1661,
+      "sector": "Technology",
+      "ticker": "MSFT"
+    },
+    {
+      "sentiment": -0.1126,
+      "return": 1.9394,
+      "sector": "Technology",
+      "ticker": "NVDA"
+    },
+    {
+      "sentiment": -0.1126,
+      "return": 3.677,
+      "sector": "Technology",
+      "ticker": "GOOGL"
+    },
+    {
+      "sentiment": -0.1126,
+      "return": 0.7368,
+      "sector": "Technology",
+      "ticker": "META"
+    },
+    {
+      "sentiment": -0.0675,
+      "return": -6.5599,
+      "sector": "Automotive",
+      "ticker": "TSLA"
+    },
+    {
+      "sentiment": -0.0675,
+      "return": -2.8683,
+      "sector": "Automotive",
+      "ticker": "F"
+    },
+    {
+      "sentiment": -0.0675,
+      "return": -1.1199,
+      "sector": "Automotive",
+      "ticker": "GM"
+    },
+    {
+      "sentiment": -0.1705,
+      "return": -1.3944,
+      "sector": "Energy",
+      "ticker": "XOM"
+    },
+    {
+      "sentiment": -0.1705,
+      "return": -0.5522,
+      "sector": "Energy",
+      "ticker": "CVX"
+    },
+    {
+      "sentiment": -0.1705,
+      "return": -5.4129,
+      "sector": "Energy",
+      "ticker": "SLB"
+    },
+    {
+      "sentiment": 0.0156,
+      "return": 0.476,
+      "sector": "Financials",
+      "ticker": "JPM"
+    },
+    {
+      "sentiment": 0.0156,
+      "return": -4.9359,
+      "sector": "Financials",
+      "ticker": "GS"
+    },
+    {
+      "sentiment": 0.0156,
+      "return": -0.1113,
+      "sector": "Financials",
+      "ticker": "BAC"
+    },
+    {
+      "sentiment": 0.0156,
+      "return": -2.9047,
+      "sector": "Financials",
+      "ticker": "MS"
+    },
+    {
+      "sentiment": 0.146,
+      "return": 2.016,
+      "sector": "Healthcare",
+      "ticker": "JNJ"
+    },
+    {
+      "sentiment": 0.146,
+      "return": 1.3624,
+      "sector": "Healthcare",
+      "ticker": "PFE"
+    },
+    {
+      "sentiment": 0.146,
+      "return": -8.0442,
+      "sector": "Healthcare",
+      "ticker": "MRNA"
+    },
+    {
+      "sentiment": 0.146,
+      "return": 0.7567,
+      "sector": "Healthcare",
+      "ticker": "UNH"
+    },
+    {
+      "sentiment": 0.0232,
+      "return": -2.5809,
+      "sector": "Macro",
+      "ticker": "SPY"
+    },
+    {
+      "sentiment": 0.0232,
+      "return": -4.8001,
+      "sector": "Macro",
+      "ticker": "QQQ"
+    },
+    {
+      "sentiment": 0.0291,
+      "return": -1.2499,
+      "sector": "Technology",
+      "ticker": "AAPL"
+    },
+    {
+      "sentiment": 0.0291,
+      "return": -2.6586,
+      "sector": "Technology",
+      "ticker": "MSFT"
+    },
+    {
+      "sentiment": 0.0291,
+      "return": -6.2014,
+      "sector": "Technology",
+      "ticker": "NVDA"
+    },
+    {
+      "sentiment": 0.0291,
+      "return": -0.9834,
+      "sector": "Technology",
+      "ticker": "GOOGL"
+    },
+    {
+      "sentiment": 0.0291,
+      "return": -5.5085,
+      "sector": "Technology",
+      "ticker": "META"
+    }
+  ]
+}

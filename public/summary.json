@@ -1,0 +1,109 @@
+{
+  "total_headlines": 428,
+  "composite_score": -0.047,
+  "mean_confidence": 0.8098,
+  "label_counts": {
+    "pos": 69,
+    "neg": 100,
+    "neu": 259
+  },
+  "label_pct": {
+    "pos": 16.1,
+    "neg": 23.4,
+    "neu": 60.5
+  },
+  "daily": [
+    {
+      "date": "2026-05-30",
+      "positive": 15.4,
+      "negative": 23.1,
+      "neutral": 61.5,
+      "count": 26
+    },
+    {
+      "date": "2026-05-31",
+      "positive": 0.0,
+      "negative": 25.0,
+      "neutral": 75.0,
+      "count": 32
+    },
+    {
+      "date": "2026-06-01",
+      "positive": 20.5,
+      "negative": 28.8,
+      "neutral": 50.7,
+      "count": 73
+    },
+    {
+      "date": "2026-06-02",
+      "positive": 16.7,
+      "negative": 17.9,
+      "neutral": 65.4,
+      "count": 78
+    },
+    {
+      "date": "2026-06-03",
+      "positive": 19.0,
+      "negative": 23.8,
+      "neutral": 57.1,
+      "count": 84
+    },
+    {
+      "date": "2026-06-04",
+      "positive": 18.1,
+      "negative": 20.8,
+      "neutral": 61.1,
+      "count": 72
+    },
+    {
+      "date": "2026-06-05",
+      "positive": 12.7,
+      "negative": 25.4,
+      "neutral": 61.9,
+      "count": 63
+    }
+  ],
+  "sector_scores": [
+    {
+      "sector": "Healthcare",
+      "score": 0.283,
+      "count": 73
+    },
+    {
+      "sector": "Technology",
+      "score": -0.027,
+      "count": 77
+    },
+    {
+      "sector": "Automotive",
+      "score": -0.034,
+      "count": 67
+    },
+    {
+      "sector": "Macro",
+      "score": -0.127,
+      "count": 67
+    },
+    {
+      "sector": "Financials",
+      "score": -0.141,
+      "count": 73
+    },
+    {
+      "sector": "Energy",
+      "score": -0.246,
+      "count": 71
+    }
+  ],
+  "source_counts": {
+    "Yahoo Entertainment": 83,
+    "Android Central": 36,
+    "BI": 30,
+    "Gizmodo.com": 22,
+    "The Verge": 15,
+    "PRNewswire": 15,
+    "Barchart.com": 13,
+    "Abcnews.com": 12
+  },
+  "generated_at": "2026-06-06T20:25:57.923445"
+}
